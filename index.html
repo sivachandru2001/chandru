@@ -1,49 +1,599 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#100907">
 <meta name="description" content="Sivachandru — Software professional focused on QA, software testing, billing products and AI-powered applications.">
 <title>Sivachandru — Software Testing & QA</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#100907;--panel:#1b110d;--panel2:#24150f;--ink:#f5eee8;--muted:#b9a99e;--line:#3b2921;--accent:#f05a2a;--accent2:#ff9561;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono,.eyebrow,.nav a,.tag,.index,.date{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em}
-header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:1.4rem;font-weight:800;letter-spacing:-.09em}.brand span,h1 span,.accent{color:var(--accent)}nav{display:flex;gap:25px;align-items:center}nav a{font-size:.67rem;color:var(--muted)}nav a:hover{color:var(--accent2)}nav .contact-link{border:1px solid var(--accent);padding:9px 13px;color:var(--ink)}
-.hero{padding:94px 0 65px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #6b2b18;border-radius:50%;right:-115px;top:65px;box-shadow:0 0 0 42px #f05a2a08,0 0 0 90px #f05a2a05;pointer-events:none}
-.eyebrow{font-size:.68rem;color:var(--accent2);display:flex;gap:11px;align-items:center}.eyebrow:before{content:"";width:25px;height:1px;background:var(--accent)}
-h1{font-size:clamp(4.5rem,12vw,9.4rem);line-height:.86;letter-spacing:-.1em;margin:27px 0;position:relative;z-index:1}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:35px;position:relative;z-index:1}.lead{max-width:570px;color:#d1c3b9;font-size:clamp(1rem,2vw,1.22rem);margin:0}.lead strong{color:var(--ink)}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;padding:13px 17px;border:1px solid var(--line);font-size:.75rem;font-weight:800;transition:.2s}.btn.primary{background:var(--accent);color:#190b06;border-color:var(--accent)}.btn:hover{transform:translateY(-3px);border-color:var(--accent2)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin-top:65px}.stat{padding:20px 0}.stat+.stat{border-left:1px solid var(--line);padding-left:25px}.stat b{display:block;font-size:1.45rem;letter-spacing:-.06em}.stat small{font: .62rem "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
-section{padding:88px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}.heading h2{font-size:clamp(2.5rem,6vw,4.8rem);line-height:.94;letter-spacing:-.085em;margin:12px 0 0}.note{max-width:330px;color:var(--muted);font-size:.88rem}
-.about{display:grid;grid-template-columns:1.1fr .9fr;gap:55px}.about-copy{font-size:1.05rem;color:#d1c3b9}.about-copy p{margin:0 0 17px}.about-copy strong{color:var(--ink)}.facts{background:var(--panel);border:1px solid var(--line);padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:23px}.fact small{display:block;font: .61rem "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px}.fact b{font-size:.9rem}
-.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.skill{background:var(--panel);border:1px solid var(--line);padding:21px;min-height:168px}.index{font-size:.61rem;color:var(--accent)}.skill h3{font-size:1.03rem;margin:24px 0 8px;letter-spacing:-.04em}.skill p{font-size:.79rem;color:var(--muted);margin:0}
-.projects{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project{background:var(--panel);border:1px solid var(--line);padding:28px;min-height:365px;display:flex;flex-direction:column;position:relative;overflow:hidden}.project:after{content:"";position:absolute;width:205px;height:205px;border:1px solid #f05a2a55;border-radius:50%;right:-82px;top:65px;box-shadow:0 0 0 27px #f05a2a08,0 0 0 55px #f05a2a05}.project:nth-child(2):after{border-radius:28px;transform:rotate(35deg)}.project-top{display:flex;justify-content:space-between;color:var(--muted);font: .63rem "DM Mono",monospace;letter-spacing:.1em}.project h3{font-size:clamp(2rem,4vw,3.4rem);line-height:.94;letter-spacing:-.08em;margin:66px 0 13px;position:relative;z-index:1}.project p{max-width:410px;color:var(--muted);font-size:.87rem;position:relative;z-index:1}.project-bottom{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto;padding-top:22px;position:relative;z-index:1}.tag{font-size:.55rem;border:1px solid var(--line);padding:6px 8px;color:#ddcec3}
-.case-note{border:1px solid var(--line);border-top:0;padding:18px 24px;color:var(--muted);font-size:.82rem}.case-note strong{color:var(--ink)}
-.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:step}.step{border-top:1px solid var(--accent);background:var(--panel);padding:18px;counter-increment:step}.step:before{content:"0" counter(step);font: .65rem "DM Mono",monospace;color:var(--accent)}.step b{display:block;margin:17px 0 5px;font-size:.92rem}.step p{font-size:.76rem;color:var(--muted);margin:0}
-.experience{border-top:1px solid var(--line)}.exp{display:grid;grid-template-columns:170px 1fr;gap:28px;padding:25px 0;border-bottom:1px solid var(--line)}.date{font-size:.65rem;color:var(--accent2)}.exp h3{font-size:1.2rem;margin:0 0 5px;letter-spacing:-.04em}.exp p{font-size:.85rem;color:var(--muted);margin:0;max-width:750px}
-.education{display:flex;justify-content:space-between;gap:20px;align-items:center;background:var(--panel2);border:1px solid var(--line);padding:26px}.education h3{margin:0;font-size:1.25rem;letter-spacing:-.05em}.education p{margin:4px 0 0;color:var(--muted)}.year{font: .75rem "DM Mono",monospace;color:var(--accent2)}
-.contact{background:var(--accent);color:#190b06;padding:72px 0}.contact .eyebrow{color:#3b170a}.contact .eyebrow:before{background:#3b170a}.contact h2{font-size:clamp(3.1rem,8vw,6.8rem);line-height:.9;letter-spacing:-.09em;margin:22px 0 27px}.contact-links{display:flex;gap:18px;flex-wrap:wrap}.contact-links a{font-size:.78rem;font-weight:800;border-bottom:1px solid #8a3518;padding-bottom:3px}.contact p{font-size:.82rem;margin-top:25px}
-footer{padding:24px 0;color:var(--muted);font: .62rem "DM Mono",monospace;letter-spacing:.08em;display:flex;justify-content:space-between;gap:15px}
-.reveal{opacity:0;transform:translateY(18px);transition:.65s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:800px){nav{gap:13px}nav a:not(.contact-link){display:none}.hero{padding:72px 0 52px}.hero-bottom{display:block}.actions{margin-top:25px}.about{grid-template-columns:1fr;gap:25px}.skill-grid{grid-template-columns:repeat(2,1fr)}.workflow{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}section{padding:70px 0}.heading{display:block}.note{margin-top:16px}.exp{grid-template-columns:1fr;gap:7px}}
-@media(max-width:480px){.wrap{width:calc(100% - 32px)}header{height:67px}.hero{padding-top:60px}h1{font-size:clamp(4rem,19vw,6rem)}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding-left:0}.stat:nth-child(2){padding-left:18px}.facts{padding:19px;gap:18px}.skill-grid,.workflow{gap:8px}.skill{padding:16px;min-height:160px}.project{padding:22px}.education{align-items:start;flex-direction:column}footer{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+:root{
+--bg:#100907;
+--panel:#1b110d;
+--panel2:#24150f;
+--ink:#f5eee8;
+--muted:#b9a99e;
+--line:#3b2921;
+--accent:#f05a2a;
+--accent2:#ff9561;
+--max:1160px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:var(--bg);
+color:var(--ink);
+font-family:Manrope,Arial,sans-serif;
+line-height:1.65
+}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+.mono,.eyebrow,.nav a,.tag,.index,.date{
+font-family:"DM Mono",monospace;
+text-transform:uppercase;
+letter-spacing:.1em
+}
+
+header{
+height:78px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+border-bottom:1px solid var(--line)
+}
+.brand{
+font-size:1.4rem;
+font-weight:800;
+letter-spacing:-.09em
+}
+.brand span,h1 span,.accent{color:var(--accent)}
+nav{display:flex;gap:25px;align-items:center}
+nav a{font-size:.67rem;color:var(--muted)}
+nav a:hover{color:var(--accent2)}
+nav .contact-link{
+border:1px solid var(--accent);
+padding:9px 13px;
+color:var(--ink)
+}
+
+.hero{
+padding:94px 0 65px;
+position:relative;
+overflow:hidden
+}
+.hero:after{
+content:"";
+position:absolute;
+width:440px;
+height:440px;
+border:1px solid #6b2b18;
+border-radius:50%;
+right:-115px;
+top:65px;
+box-shadow:0 0 0 42px #f05a2a08,0 0 0 90px #f05a2a05;
+pointer-events:none
+}
+.eyebrow{
+font-size:.68rem;
+color:var(--accent2);
+display:flex;
+gap:11px;
+align-items:center
+}
+.eyebrow:before{
+content:"";
+width:25px;
+height:1px;
+background:var(--accent)
+}
+h1{
+font-size:clamp(4.5rem,12vw,9.4rem);
+line-height:.86;
+letter-spacing:-.1em;
+margin:27px 0;
+position:relative;
+z-index:1
+}
+.hero-bottom{
+display:flex;
+justify-content:space-between;
+align-items:end;
+gap:35px;
+position:relative;
+z-index:1
+}
+.lead{
+max-width:570px;
+color:#d1c3b9;
+font-size:clamp(1rem,2vw,1.22rem);
+margin:0
+}
+.lead strong{color:var(--ink)}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{
+display:inline-flex;
+padding:13px 17px;
+border:1px solid var(--line);
+font-size:.75rem;
+font-weight:800;
+transition:.2s
+}
+.btn.primary{
+background:var(--accent);
+color:#190b06;
+border-color:var(--accent)
+}
+.btn:hover{transform:translateY(-3px);border-color:var(--accent2)}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+border-block:1px solid var(--line);
+margin-top:65px
+}
+.stat{padding:20px 0}
+.stat+.stat{border-left:1px solid var(--line);padding-left:25px}
+.stat b{
+display:block;
+font-size:1.45rem;
+letter-spacing:-.06em
+}
+.stat small{
+font:.62rem "DM Mono",monospace;
+color:var(--muted);
+text-transform:uppercase;
+letter-spacing:.1em
+}
+
+section{padding:88px 0}
+.heading{
+display:flex;
+justify-content:space-between;
+align-items:end;
+gap:25px;
+margin-bottom:38px
+}
+.heading h2{
+font-size:clamp(2.5rem,6vw,4.8rem);
+line-height:.94;
+letter-spacing:-.085em;
+margin:12px 0 0
+}
+.note{
+max-width:330px;
+color:var(--muted);
+font-size:.88rem
+}
+
+.about{
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:55px
+}
+.about-copy{font-size:1.05rem;color:#d1c3b9}
+.about-copy p{margin:0 0 17px}
+.about-copy strong{color:var(--ink)}
+.facts{
+background:var(--panel);
+border:1px solid var(--line);
+padding:26px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:23px
+}
+.fact small{
+display:block;
+font:.61rem "DM Mono",monospace;
+color:var(--muted);
+text-transform:uppercase;
+letter-spacing:.1em;
+margin-bottom:5px
+}
+.fact b{font-size:.9rem}
+
+.skill-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:11px
+}
+.skill{
+background:var(--panel);
+border:1px solid var(--line);
+padding:21px;
+min-height:168px
+}
+.index{font-size:.61rem;color:var(--accent)}
+.skill h3{
+font-size:1.03rem;
+margin:24px 0 8px;
+letter-spacing:-.04em
+}
+.skill p{font-size:.79rem;color:var(--muted);margin:0}
+
+.projects{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:14px
+}
+.project{
+background:var(--panel);
+border:1px solid var(--line);
+padding:28px;
+min-height:365px;
+display:flex;
+flex-direction:column;
+position:relative;
+overflow:hidden
+}
+.project:after{
+content:"";
+position:absolute;
+width:205px;
+height:205px;
+border:1px solid #f05a2a55;
+border-radius:50%;
+right:-82px;
+top:65px;
+box-shadow:0 0 0 27px #f05a2a08,0 0 0 55px #f05a2a05
+}
+.project:nth-child(2):after{
+border-radius:28px;
+transform:rotate(35deg)
+}
+.project-top{
+display:flex;
+justify-content:space-between;
+color:var(--muted);
+font:.63rem "DM Mono",monospace;
+letter-spacing:.1em
+}
+.project h3{
+font-size:clamp(2rem,4vw,3.4rem);
+line-height:.94;
+letter-spacing:-.08em;
+margin:66px 0 13px;
+position:relative;
+z-index:1
+}
+.project p{
+max-width:410px;
+color:var(--muted);
+font-size:.87rem;
+position:relative;
+z-index:1
+}
+.project-bottom{
+display:flex;
+gap:7px;
+flex-wrap:wrap;
+margin-top:auto;
+padding-top:22px;
+position:relative;
+z-index:1
+}
+.tag{
+font-size:.55rem;
+border:1px solid var(--line);
+padding:6px 8px;
+color:#ddcec3
+}
+.case-note{
+border:1px solid var(--line);
+border-top:0;
+padding:18px 24px;
+color:var(--muted);
+font-size:.82rem
+}
+.case-note strong{color:var(--ink)}
+
+.workflow{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+counter-reset:step
+}
+.step{
+border-top:1px solid var(--accent);
+background:var(--panel);
+padding:18px;
+counter-increment:step
+}
+.step:before{
+content:"0" counter(step);
+font:.65rem "DM Mono",monospace;
+color:var(--accent)
+}
+.step b{display:block;margin:17px 0 5px;font-size:.92rem}
+.step p{font-size:.76rem;color:var(--muted);margin:0}
+
+.experience{border-top:1px solid var(--line)}
+.exp{
+display:grid;
+grid-template-columns:170px 1fr;
+gap:28px;
+padding:25px 0;
+border-bottom:1px solid var(--line)
+}
+.date{font-size:.65rem;color:var(--accent2)}
+.exp h3{font-size:1.2rem;margin:0 0 5px;letter-spacing:-.04em}
+.exp p{font-size:.85rem;color:var(--muted);margin:0;max-width:750px}
+
+.education{
+display:flex;
+justify-content:space-between;
+gap:20px;
+align-items:center;
+background:var(--panel2);
+border:1px solid var(--line);
+padding:26px
+}
+.education h3{margin:0;font-size:1.25rem;letter-spacing:-.05em}
+.education p{margin:4px 0 0;color:var(--muted)}
+.year{font:.75rem "DM Mono",monospace;color:var(--accent2)}
+
+/* BEYOND THE KEYBOARD */
+
+.beyond-intro{
+max-width:720px;
+color:#d1c3b9;
+font-size:1.02rem;
+margin-bottom:30px
+}
+
+.interest-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:14px
+}
+
+.interest-card{
+background:var(--panel);
+border:1px solid var(--line);
+padding:26px;
+min-height:205px;
+position:relative;
+overflow:hidden;
+transition:.25s ease
+}
+
+.interest-card:hover{
+transform:translateY(-5px);
+border-color:var(--accent)
+}
+
+.interest-icon{
+font-size:1.7rem;
+color:var(--accent);
+margin-bottom:24px
+}
+
+.interest-card h3{
+font-size:1.2rem;
+letter-spacing:-.05em;
+margin:0 0 9px
+}
+
+.interest-card p{
+font-size:.83rem;
+color:var(--muted);
+margin:0;
+max-width:390px
+}
+
+.personal-motto{
+margin-top:15px;
+background:var(--panel2);
+border:1px solid var(--line);
+padding:27px
+}
+
+.personal-motto small{
+font:.63rem "DM Mono",monospace;
+color:var(--accent2);
+letter-spacing:.1em
+}
+
+.personal-motto h3{
+font-size:clamp(1.5rem,4vw,2.5rem);
+line-height:1.15;
+letter-spacing:-.06em;
+margin:13px 0 0
+}
+
+/* CONTACT */
+
+.contact{
+background:var(--accent);
+color:#190b06;
+padding:72px 0
+}
+.contact .eyebrow{color:#3b170a}
+.contact .eyebrow:before{background:#3b170a}
+.contact h2{
+font-size:clamp(3.1rem,8vw,6.8rem);
+line-height:.9;
+letter-spacing:-.09em;
+margin:22px 0 27px
+}
+.contact-links{display:flex;gap:18px;flex-wrap:wrap}
+.contact-links a{
+font-size:.78rem;
+font-weight:800;
+border-bottom:1px solid #8a3518;
+padding-bottom:3px
+}
+.contact p{font-size:.82rem;margin-top:25px}
+
+footer{
+padding:24px 0;
+color:var(--muted);
+font:.62rem "DM Mono",monospace;
+letter-spacing:.08em;
+display:flex;
+justify-content:space-between;
+gap:15px
+}
+
+.reveal{
+opacity:0;
+transform:translateY(18px);
+transition:.65s ease
+}
+.reveal.visible{
+opacity:1;
+transform:none
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px){
+nav{gap:13px}
+nav a:not(.contact-link){display:none}
+.hero{padding:72px 0 52px}
+.hero-bottom{display:block}
+.actions{margin-top:25px}
+.about{grid-template-columns:1fr;gap:25px}
+.skill-grid{grid-template-columns:repeat(2,1fr)}
+.workflow{grid-template-columns:repeat(2,1fr)}
+.projects{grid-template-columns:1fr}
+section{padding:70px 0}
+.heading{display:block}
+.note{margin-top:16px}
+.exp{grid-template-columns:1fr;gap:7px}
+}
+
+@media(max-width:480px){
+.wrap{width:calc(100% - 32px)}
+header{height:67px}
+.hero{padding-top:60px}
+h1{font-size:clamp(4rem,19vw,6rem)}
+.stats{grid-template-columns:1fr 1fr}
+.stat:last-child{
+grid-column:1/-1;
+border-left:0;
+border-top:1px solid var(--line);
+padding-left:0
+}
+.stat:nth-child(2){padding-left:18px}
+.facts{padding:19px;gap:18px}
+.skill-grid,.workflow{gap:8px}
+.skill{padding:16px;min-height:160px}
+.project{padding:22px}
+.education{align-items:start;flex-direction:column}
+footer{flex-direction:column}
+.interest-grid{grid-template-columns:1fr}
+.interest-card{min-height:175px}
+}
+
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.reveal{opacity:1;transform:none;transition:none}
+*{transition:none!important}
+}
 </style>
 </head>
+
 <body>
-<header class="wrap"><a class="brand" href="#home">SC<span>.</span></a><nav aria-label="Main navigation"><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#experience">EXPERIENCE</a><a class="contact-link" href="#contact">LET'S TALK ↗</a></nav></header>
+
+<header class="wrap">
+<a class="brand" href="#home">SC<span>.</span></a>
+<nav aria-label="Main navigation">
+<a href="#about">ABOUT</a>
+<a href="#skills">SKILLS</a>
+<a href="#projects">PROJECTS</a>
+<a href="#beyond">BEYOND</a>
+<a href="#experience">EXPERIENCE</a>
+<a class="contact-link" href="#contact">LET'S TALK ↗</a>
+</nav>
+</header>
+
 <main>
+
+<!-- HERO -->
+
 <section class="wrap hero" id="home">
 <div class="eyebrow">SOFTWARE TESTING · QA · PRODUCT QUALITY</div>
+
 <h1>SIVA<br>CHANDRU<span>.</span></h1>
-<div class="hero-bottom"><p class="lead"><strong>I test. I build. I improve digital experiences.</strong><br>Software professional with hands-on exposure to billing software and AI-powered products, bringing together development understanding and a tester's eye for detail.</p><div class="actions"><a class="btn primary" href="#projects">EXPLORE MY WORK ↘</a><a class="btn" href="mailto:workwithchandru@gmail.com">GET IN TOUCH ↗</a></div></div>
-<div class="stats"><div class="stat"><b>02<span class="accent">+</span></b><small>Years of experience</small></div><div class="stat"><b>02</b><small>Featured products</small></div><div class="stat"><b>QA × DEV</b><small>Professional focus</small></div></div>
+
+<div class="hero-bottom">
+<p class="lead">
+<strong>I test. I build. I improve digital experiences.</strong><br>
+Software professional with hands-on exposure to billing software and AI-powered products, bringing together development understanding and a tester's eye for detail.
+</p>
+
+<div class="actions">
+<a class="btn primary" href="#projects">EXPLORE MY WORK ↘</a>
+<a class="btn" href="mailto:workwithchandru@gmail.com">GET IN TOUCH ↗</a>
+</div>
+</div>
+
+<div class="stats">
+<div class="stat">
+<b>02<span class="accent">+</span></b>
+<small>Years of experience</small>
+</div>
+<div class="stat">
+<b>02</b>
+<small>Featured products</small>
+</div>
+<div class="stat">
+<b>QA × DEV</b>
+<small>Professional focus</small>
+</div>
+</div>
 </section>
-<section class="wrap" id="about"><div class="heading reveal"><div><div class="eyebrow">01 / ABOUT ME</div><h2>Curious by nature.<br>Quality by practice.</h2></div><p class="note">I enjoy understanding how products work, exploring real user journeys and helping teams deliver dependable software.</p></div>
-<div class="about reveal"><div class="about-copy"><p>I'm <strong>Sivachandru</strong>, a software professional with around two years of experience across business software and AI-powered applications.</p><p>My work has included software development, billing product workflows, and QA activities for an AI-based interview solution. I focus on understanding requirements, exploring edge cases, identifying defects and communicating issues clearly.</p><p>I value practical testing, clear documentation and collaboration between development and QA. I am continuing to strengthen my automation and technical testing skills.</p></div>
-<div class="facts"><div class="fact"><small>Current company</small><b>SSB Soft</b></div><div class="fact"><small>Current role</small><b>Software Developer</b></div><div class="fact"><small>QA focus</small><b>Software Testing</b></div><div class="fact"><small>Location</small><b>Tamil Nadu, India</b></div><div class="fact"><small>Experience</small><b>2 Years</b></div><div class="fact"><small>Product exposure</small><b>POS & AI</b></div></div></div></section>
-<section class="wrap" id="skills"><div class="heading reveal"><div><div class="eyebrow">02 / CAPABILITIES</div><h2>Skills & toolkit<span class="accent">.</span></h2></div><p class="note">Testing methods, programming fundamentals and tools used across the software quality process.</p></div>
+
+<!-- ABOUT -->
+
+<section class="wrap" id="about">
+<div class="heading reveal">
+<div>
+<div class="eyebrow">01 / ABOUT ME</div>
+<h2>Curious by nature.<br>Quality by practice.</h2>
+</div>
+<p class="note">
+I enjoy understanding how products work, exploring real user journeys and helping teams deliver dependable software.
+</p>
+</div>
+
+<div class="about reveal">
+<div class="about-copy">
+<p>I'm <strong>Sivachandru</strong>, a software professional with around two years of experience across business software and AI-powered applications.</p>
+<p>My work has included software development, billing product workflows, and QA activities for an AI-based interview solution. I focus on understanding requirements, exploring edge cases, identifying defects and communicating issues clearly.</p>
+<p>I value practical testing, clear documentation and collaboration between development and QA. I am continuing to strengthen my automation and technical testing skills.</p>
+</div>
+
+<div class="facts">
+<div class="fact"><small>Current company</small><b>SSB Soft</b></div>
+<div class="fact"><small>Current role</small><b>Software Developer</b></div>
+<div class="fact"><small>QA focus</small><b>Software Testing</b></div>
+<div class="fact"><small>Location</small><b>Tamil Nadu, India</b></div>
+<div class="fact"><small>Experience</small><b>2 Years</b></div>
+<div class="fact"><small>Product exposure</small><b>POS & AI</b></div>
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section class="wrap" id="skills">
+<div class="heading reveal">
+<div>
+<div class="eyebrow">02 / CAPABILITIES</div>
+<h2>Skills & toolkit<span class="accent">.</span></h2>
+</div>
+<p class="note">Testing methods, programming fundamentals and tools used across the software quality process.</p>
+</div>
+
 <div class="skill-grid reveal">
 <article class="skill"><span class="index">01 / TESTING</span><h3>Functional & UI</h3><p>UI, smoke, sanity, regression, exploratory and negative testing.</p></article>
 <article class="skill"><span class="index">02 / QUALITY</span><h3>Compatibility</h3><p>Cross-browser, compatibility and risk-based testing.</p></article>
@@ -53,21 +603,215 @@ footer{padding:24px 0;color:var(--muted);font: .62rem "DM Mono",monospace;letter
 <article class="skill"><span class="index">06 / TOOLING</span><h3>QA Tools</h3><p>Jira, Postman, Selenium, Better Bugs and Jamstack.</p></article>
 <article class="skill"><span class="index">07 / DELIVERY</span><h3>CI / CD</h3><p>GitHub Actions and CI/CD workflow exposure.</p></article>
 <article class="skill"><span class="index">08 / ANALYSIS</span><h3>Problem Solving</h3><p>Test data management and root cause analysis.</p></article>
-</div></section>
-<section class="wrap" id="projects"><div class="heading reveal"><div><div class="eyebrow">03 / SELECTED WORK</div><h2>Projects<span class="accent">.</span></h2></div><p class="note">A snapshot of the products I've contributed to through development, testing and quality assurance.</p></div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="wrap" id="projects">
+<div class="heading reveal">
+<div>
+<div class="eyebrow">03 / SELECTED WORK</div>
+<h2>Projects<span class="accent">.</span></h2>
+</div>
+<p class="note">A snapshot of the products I've contributed to through development, testing and quality assurance.</p>
+</div>
+
 <div class="projects reveal">
-<article class="project"><div class="project-top"><span>PROJECT / 001</span><span>BUSINESS SOFTWARE</span></div><h3>Zetni<br>POS<span class="accent">.</span></h3><p>A point-of-sale and billing software solution. My involvement spans product development, testing and deployment activities. Areas worked on include billing, GST, quotations, payments, job work and printing workflows.</p><div class="project-bottom"><span class="tag">BILLING</span><span class="tag">GST</span><span class="tag">QUOTATIONS</span><span class="tag">PAYMENTS</span><span class="tag">QA & DELIVERY</span></div></article>
-<article class="project"><div class="project-top"><span>PROJECT / 002</span><span>AI PRODUCT</span></div><h3>Tulifo<br>AI<span class="accent">.</span></h3><p>An AI-powered recruitment and interview solution. My QA exposure includes job creation, resume upload and document processing, candidate workflows, interview experiences and UI/functional validation.</p><div class="project-bottom"><span class="tag">AI RECRUITMENT</span><span class="tag">RESUME & OCR</span><span class="tag">INTERVIEWS</span><span class="tag">UI TESTING</span><span class="tag">REGRESSION</span></div></article>
-</div><div class="case-note reveal"><strong>Project confidentiality:</strong> This portfolio describes product areas at a high level. Internal customer data, credentials, screenshots and confidential implementation details are intentionally not displayed.</div></section>
-<section class="wrap" id="workflow"><div class="heading reveal"><div><div class="eyebrow">04 / HOW I WORK</div><h2>My QA workflow<span class="accent">.</span></h2></div><p class="note">A structured approach to checking product behaviour and supporting reliable releases.</p></div>
-<div class="workflow reveal"><div class="step"><b>Understand</b><p>Review requirements, acceptance criteria and user journeys.</p></div><div class="step"><b>Plan</b><p>Identify scenarios, edge cases, test data and risks.</p></div><div class="step"><b>Execute</b><p>Run functional, UI, API, exploratory and regression checks.</p></div><div class="step"><b>Report</b><p>Document clear reproduction steps, expected and actual results.</p></div><div class="step"><b>Retest</b><p>Verify fixes and check related functionality for regressions.</p></div><div class="step"><b>Collaborate</b><p>Share findings with developers and product stakeholders.</p></div><div class="step"><b>Validate</b><p>Check key workflows and release readiness.</p></div><div class="step"><b>Improve</b><p>Use findings and root-cause thinking to improve coverage.</p></div></div></section>
-<section class="wrap" id="experience"><div class="heading reveal"><div><div class="eyebrow">05 / CAREER PATH</div><h2>Experience<span class="accent">.</span></h2></div></div>
-<div class="experience reveal"><div class="exp"><div class="date">CURRENT</div><div><h3>SSB Soft</h3><p><strong>Software Developer</strong> · Contributing to software product development with hands-on QA and testing responsibilities across billing and AI-powered applications.</p></div></div><div class="exp"><div class="date">PREVIOUS</div><div><h3>HDFC Sales Pvt. Ltd.</h3><p>Previous professional experience in a sales organisation.developing strong communication, customer relationship management, client handling, and problem-solving skills while gaining valuable professional experience in the financial services sector.</p></div></div></div></section>
-<section class="wrap" id="education"><div class="heading reveal"><div><div class="eyebrow">06 / EDUCATION</div><h2>Education<span class="accent">.</span></h2></div></div><div class="education reveal"><div><h3>Master of Computer Applications (MCA)</h3><p>Bharathidasan University</p></div><div class="year">2026</div></div></section>
-<section class="contact" id="contact"><div class="wrap reveal"><div class="eyebrow">07 / CONTACT</div><h2>Let's make<br>software better<span style="color:#fff">.</span></h2><div class="contact-links"><a href="mailto:workwithchandru@gmail.com">EMAIL ↗</a><a href="https://github.com/sivachandru2001" target="_blank" rel="noopener">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LINKEDIN · UPDATE PROFILE URL ↗</a></div><p>Tamil Nadu, India · +91 90250 99945</p></div></section>
-</main><footer class="wrap"><span>© <span id="year"></span> SIVACHANDRU</span><span>BUILT WITH CURIOSITY & CARE</span></footer>
+<article class="project">
+<div class="project-top"><span>PROJECT / 001</span><span>BUSINESS SOFTWARE</span></div>
+<h3>Zetni<br>POS<span class="accent">.</span></h3>
+<p>A point-of-sale and billing software solution. My involvement spans product development, testing and deployment activities. Areas worked on include billing, GST, quotations, payments, job work and printing workflows.</p>
+<div class="project-bottom">
+<span class="tag">BILLING</span>
+<span class="tag">GST</span>
+<span class="tag">QUOTATIONS</span>
+<span class="tag">PAYMENTS</span>
+<span class="tag">QA & DELIVERY</span>
+</div>
+</article>
+
+<article class="project">
+<div class="project-top"><span>PROJECT / 002</span><span>AI PRODUCT</span></div>
+<h3>Tulifo<br>AI<span class="accent">.</span></h3>
+<p>An AI-powered recruitment and interview solution. My QA exposure includes job creation, resume upload and document processing, candidate workflows, interview experiences and UI/functional validation.</p>
+<div class="project-bottom">
+<span class="tag">AI RECRUITMENT</span>
+<span class="tag">RESUME & OCR</span>
+<span class="tag">INTERVIEWS</span>
+<span class="tag">UI TESTING</span>
+<span class="tag">REGRESSION</span>
+</div>
+</article>
+</div>
+
+<div class="case-note reveal">
+<strong>Project confidentiality:</strong> This portfolio describes product areas at a high level. Internal customer data, credentials, screenshots and confidential implementation details are intentionally not displayed.
+</div>
+</section>
+
+<!-- QA WORKFLOW -->
+
+<section class="wrap" id="workflow">
+<div class="heading reveal">
+<div>
+<div class="eyebrow">04 / HOW I WORK</div>
+<h2>My QA workflow<span class="accent">.</span></h2>
+</div>
+<p class="note">A structured approach to checking product behaviour and supporting reliable releases.</p>
+</div>
+
+<div class="workflow reveal">
+<div class="step"><b>Understand</b><p>Review requirements, acceptance criteria and user journeys.</p></div>
+<div class="step"><b>Plan</b><p>Identify scenarios, edge cases, test data and risks.</p></div>
+<div class="step"><b>Execute</b><p>Run functional, UI, API, exploratory and regression checks.</p></div>
+<div class="step"><b>Report</b><p>Document clear reproduction steps, expected and actual results.</p></div>
+<div class="step"><b>Retest</b><p>Verify fixes and check related functionality for regressions.</p></div>
+<div class="step"><b>Collaborate</b><p>Share findings with developers and product stakeholders.</p></div>
+<div class="step"><b>Validate</b><p>Check key workflows and release readiness.</p></div>
+<div class="step"><b>Improve</b><p>Use findings and root-cause thinking to improve coverage.</p></div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="wrap" id="experience">
+<div class="heading reveal">
+<div>
+<div class="eyebrow">05 / CAREER PATH</div>
+<h2>Experience<span class="accent">.</span></h2>
+</div>
+</div>
+
+<div class="experience reveal">
+<div class="exp">
+<div class="date">CURRENT</div>
+<div>
+<h3>SSB Soft</h3>
+<p><strong>Software Developer</strong> · Contributing to software product development with hands-on QA and testing responsibilities across billing and AI-powered applications.</p>
+</div>
+</div>
+
+<div class="exp">
+<div class="date">PREVIOUS</div>
+<div>
+<h3>HDFC Sales Pvt. Ltd.</h3>
+<p>Previous professional experience in a sales organisation, developing strong communication, customer relationship management, client handling, and problem-solving skills while gaining valuable professional experience in the financial services sector.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="wrap" id="education">
+<div class="heading reveal">
+<div>
+<div class="eyebrow">06 / EDUCATION</div>
+<h2>Education<span class="accent">.</span></h2>
+</div>
+</div>
+
+<div class="education reveal">
+<div>
+<h3>Master of Computer Applications (MCA)</h3>
+<p>Bharathidasan University</p>
+</div>
+<div class="year">2026</div>
+</div>
+</section>
+
+<!-- BEYOND THE KEYBOARD -->
+
+<section class="wrap" id="beyond">
+<div class="heading reveal">
+<div>
+<div class="eyebrow">07 / BEYOND THE KEYBOARD</div>
+<h2>Curious beyond code<span class="accent">.</span></h2>
+</div>
+<p class="note">
+A little glimpse into what I enjoy outside my professional life.
+</p>
+</div>
+
+<p class="beyond-intro reveal">
+Technology is my profession, but curiosity goes beyond the screen. I enjoy exploring ideas, discovering new technologies, listening to podcasts and finding inspiration through music, movies and travel.
+</p>
+
+<div class="interest-grid reveal">
+
+<article class="interest-card">
+<div class="interest-icon">◉</div>
+<h3>Podcasts & Ideas</h3>
+<p>Neuroscience, technology, AI and personal growth. I love learning through conversations and fresh perspectives.</p>
+</article>
+
+<article class="interest-card">
+<div class="interest-icon">♫</div>
+<h3>Music & Movies</h3>
+<p>Music for every mood and movies that tell memorable stories. A little entertainment keeps life balanced.</p>
+</article>
+
+<article class="interest-card">
+<div class="interest-icon">↗</div>
+<h3>Travelling</h3>
+<p>Exploring new places, experiencing different cultures and collecting memories along the way.</p>
+</article>
+
+<article class="interest-card">
+<div class="interest-icon">✳</div>
+<h3>Always Exploring</h3>
+<p>Discovering new technologies, experimenting with AI tools and staying curious about what's next.</p>
+</article>
+
+</div>
+
+<div class="personal-motto reveal">
+<small>MY PERSONAL MOTTO</small>
+<h3>Stay curious. Keep exploring. Never stop learning.</h3>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+<div class="wrap reveal">
+<div class="eyebrow">08 / CONTACT</div>
+<h2>Let's make<br>software better<span style="color:#fff">.</span></h2>
+
+<div class="contact-links">
+<a href="mailto:workwithchandru@gmail.com">EMAIL ↗</a>
+<a href="https://github.com/sivachandru2001" target="_blank" rel="noopener">GITHUB ↗</a>
+<a href="https://www.linkedin.com/" target="_blank" rel="noopener">LINKEDIN · UPDATE PROFILE URL ↗</a>
+</div>
+
+<p>Tamil Nadu, India · +91 90250 99945</p>
+</div>
+</section>
+
+</main>
+
+<footer class="wrap">
+<span>© <span id="year"></span> SIVACHANDRU</span>
+<span>BUILT WITH CURIOSITY & CARE</span>
+</footer>
+
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'))}
+
+if('IntersectionObserver' in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+if(e.isIntersecting){
+e.target.classList.add('visible');
+io.unobserve(e.target);
+}
+}),{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}else{
+document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
+}
 </script>
-</body></html>
+
+</body>
+</html>
